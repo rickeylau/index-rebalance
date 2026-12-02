@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-02T07:14:08+00:00",
+  "calendar_url": "https://raw.githubusercontent.com/rickeylau/index-rebalance/main/index-rebalance.ics",
+  "sha256": "ebbb94981a2e530f28c927a7f918262e61410762a280d8c653070e608d5730a2",
+  "event_count": 48,
+  "unique_uid_count": 48,
+  "events_today_or_later": 28,
+  "first_event_date": "2026-01-30",
+  "last_event_date": "2027-12-31",
+  "status": "ok",
+  "warnings": []
+}
